@@ -1,0 +1,124 @@
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\ApplicationInsights.config
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\csc.exe
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\System.Collections.Immutable.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\System.Reflection.Metadata.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\vbc.exe
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\VBCSCompiler.exe
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\roslyn\VBCSCompiler.exe.config
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\IFADAPI.dll.config
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\IFADAPI.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\IFADAPI.pdb
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Antlr3.Runtime.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.Agent.Intercept.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.DependencyCollector.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.Web.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.WindowsServer.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.ApplicationInsights.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.Web.Infrastructure.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Newtonsoft.Json.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Net.Http.Formatting.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Helpers.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Http.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Http.WebHost.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Mvc.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Optimization.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Razor.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.Deployment.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.Razor.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\WebGrease.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.DependencyCollector.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.Web.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.AI.WindowsServer.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.ApplicationInsights.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.Practices.EnterpriseLibrary.Data.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Newtonsoft.Json.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Net.Http.Formatting.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Helpers.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Http.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Http.WebHost.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Mvc.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Optimization.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.Razor.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.Deployment.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\System.Web.WebPages.Razor.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Antlr3.Runtime.pdb
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\bin\Microsoft.Practices.EnterpriseLibrary.Common.xml
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\obj\Debug\IFADAPI.dll
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\obj\Debug\IFADAPI.pdb
+C:\inetpub\wwwroot\IFADAPI\IFADAPI\obj\Debug\IFADAPI.csprojResolveAssemblyReference.cache
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\obj\Debug\IFADAPI.csprojAssemblyReference.cache
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\obj\Debug\IFADAPI.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\obj\Debug\IFADAPI.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\obj\Debug\IFADAPI.pdb
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\ApplicationInsights.config
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\csc.exe
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\vbc.exe
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\IFADAPI.dll.config
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\IFADAPI.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\IFADAPI.pdb
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Antlr3.Runtime.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.Web.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.ApplicationInsights.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Newtonsoft.Json.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Net.Http.Formatting.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Helpers.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Http.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Http.WebHost.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Mvc.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Optimization.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Razor.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\WebGrease.dll
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.Web.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.ApplicationInsights.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Newtonsoft.Json.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Net.Http.Formatting.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Helpers.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Http.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Http.WebHost.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Mvc.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Optimization.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.Razor.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\bin\Antlr3.Runtime.pdb
+C:\Users\User\Downloads\IFADAPI (2)\IFADAPI\IFADAPI\obj\Debug\IFADAPI.csproj.CopyComplete
